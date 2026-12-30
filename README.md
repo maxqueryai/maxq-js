@@ -1,6 +1,6 @@
 # MaxQ TypeScript API library
 
-JavaScript and TypeScript SDK for agent trajectories. Node.js 22+, typed, and dependency-free.
+JavaScript and TypeScript SDK for MaxQ, the database for agent traces. Node.js 22+, typed, and dependency-free.
 
 ```sh
 # From an app beside the maxq-js checkout

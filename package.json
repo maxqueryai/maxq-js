@@ -1,7 +1,7 @@
 {
   "name": "@maxqdb/js",
   "version": "0.1.0",
-  "description": "MaxQ client for agent trajectories in Node.js",
+  "description": "JavaScript and TypeScript SDK for MaxQ, the database for agent traces",
   "private": true,
   "license": "MIT",
   "homepage": "https://maxquery.dev",
