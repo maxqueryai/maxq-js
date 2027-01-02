@@ -1,5 +1,7 @@
 # MaxQ TypeScript API library
 
+> **Older, unpublished SDK generation.** `@maxqdb/js` is private and not published to npm. The supported agent surfaces are `@maxqdb/cli` and `@maxqdb/mcp` from `maxqueryai/maxq-agent`; recording uses the Python SDK wheel served at `/v1/sdk/python`. Do not start a new MaxQ integration from this snapshot.
+
 JavaScript and TypeScript SDK for MaxQ, the database for agent traces. Node.js 22+, typed, and dependency-free.
 
 ```sh
